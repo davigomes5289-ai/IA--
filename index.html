@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Método Fábrica Viral</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: radial-gradient(circle at top, #0a0f14, #05080c);
+    color: white;
+    overflow-x: hidden;
+    position: relative;
+}
+
+.stars {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    animation: blink 2s infinite alternate, moveStars 15s linear infinite;
+}
+
+@keyframes blink {
+    from { opacity: 0.2; }
+    to { opacity: 1; }
+}
+
+@keyframes moveStars {
+    from { transform: translateY(0px); }
+    to { transform: translateY(-100vh); }
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    max-width: 420px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.logo {
+    width: 80px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 0 20px #00ff66;
+}
+
+h1 {
+    font-size: 26px;
+    font-weight: 900;
+    animation: pulseText 2s infinite;
+}
+
+h2 {
+    font-size: 22px;
+    margin-top: 10px;
+}
+
+.green {
+    color: #00ff66;
+    text-shadow: 0 0 10px #00ff66;
+}
+
+@keyframes pulseText {
+    0% { opacity: 1; }
+    50% { opacity: 0.6; }
+    100% { opacity: 1; }
+}
+
+.card {
+    background: rgba(13, 19, 26, 0.95);
+    border: 2px solid #00ff66;
+    border-radius: 20px;
+    padding: 25px;
+    margin: 20px 0;
+    box-shadow: 0 0 30px #00ff6640;
+}
+
+.btn {
+    background: linear-gradient(90deg, #00ff66, #00cc55);
+    color: black;
+    padding: 18px;
+    border: none;
+    width: 100%;
+    font-weight: bold;
+    border-radius: 12px;
+    font-size: 16px;
+    margin: 15px 0;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    animation: pulseBtn 1.5s infinite;
+}
+
+@keyframes pulseBtn {
+    0% { box-shadow: 0 0 5px #00ff66; }
+    50% { box-shadow: 0 0 25px #00ff66; }
+    100% { box-shadow: 0 0 5px #00ff66; }
+}
+
+p {
+    color: #ccc;
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+/* 🔥 VÍDEO SEM FULLSCREEN */
+.video-wrapper{
+    width:100%;
+    border-radius:12px;
+    margin:20px 0;
+    overflow:hidden;
+    box-shadow:0 0 20px rgba(0,255,102,0.3);
+}
+
+.video{
+    width:100%;
+    height:auto;
+}
+
+video::-webkit-media-controls-fullscreen-button {
+    display:none;
+}
+
+.timer {
+    font-size: 32px;
+    margin-top: 15px;
+    color: #00ff66;
+    font-weight: bold;
+    text-shadow: 0 0 15px #00ff66;
+}
+
+.faq {
+    text-align: left;
+}
+
+.footer {
+    background: #fff;
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.modules {
+    font-size: 22px;
+    line-height: 1.8;
+    color: white;
+}
+
+.offer-price {
+    font-size: 42px;
+    margin-top: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+
+<div class="container">
+
+<img src="https://i.imgur.com/y68RM0X.png" class="logo">
+
+<h1>Método Fábrica Viral</h1>
+
+<h2>
+Como eu faturei <span class="green">R$89.952,26</span><br>
+postando vídeos com IA
+</h2>
+
+<p>Sem aparecer, sem gravar e sem saber tecnologia</p>
+
+<!-- VÍDEO CORRIGIDO -->
+<div class="video-wrapper">
+<video class="video" controls playsinline>
+<source src="https://files.catbox.moe/5dqrrk.mov" type="video/mp4">
+</video>
+</div>
+
+<a href="#" class="btn">⬇ QUERO APRENDER AGORA ⬇</a>
+
+<h2 class="green">Por que funciona?</h2>
+
+<div class="card">
+<h2 class="green">Sem Aparecer na Câmera</h2>
+<p>A IA cria tudo para você.</p>
+</div>
+
+<div class="card">
+<h2 class="green">IA Faz 90% do Trabalho</h2>
+<p>Roteiros, vozes e edição em segundos.</p>
+</div>
+
+<div class="card">
+<h2 class="green">Rápido e Escalável</h2>
+<p>Crie dezenas de vídeos em um dia.</p>
+</div>
+
+<div class="footer">peterrevela.com</div>
+
+<a href="#" class="btn">⬇ GARANTIR VAGA ⬇</a>
+
+<h2 class="green">Números reais</h2>
+
+<div class="card">
+<h1 class="green">500+</h1>
+<p>Pessoas ganhando</p>
+
+<h1 class="green">R$15k/mês</h1>
+<p>Renda média</p>
+</div>
+
+<h2 class="green">Tudo que você recebe no Método Fábrica Viral</h2>
+
+<div class="card">
+
+<div class="modules">
+Módulo 1: Criar personagens com IA .......... <span class="green">R$197✔</span><br><br>
+Módulo 2: Scripts virais .................... <span class="green">R$147✔</span><br><br>
+Módulo 3: Monetização ....................... <span class="green">R$247✔</span><br><br>
+Bônus ....................................... <span class="green">R$97✔</span>
+</div>
+
+<hr style="margin:30px 0;">
+
+<h2>
+Valor total: <span class="green">R$688,00</span><br>
+Mas você não vai pagar isso.
+</h2>
+
+<h1 class="green offer-price">
+Hoje por apenas R$47,70
+</h1>
+
+<a href="#" class="btn">
+⬇ SIM! QUERO TUDO ISSO POR R$47,70 ⬇
+</a>
+
+</div>
+
+<h2 class="green">Vagas limitadas</h2>
+
+<div class="card">
+<p>Restam apenas 12 vagas</p>
+<div class="timer" id="timer">10:00</div>
+</div>
+
+<!-- LINKS CORRETOS -->
+<a href="https://pay.kiwify.com.br/dXm5h0s" class="btn">
+ACESSAR AGORA POR R$47,70
+</a>
+
+<a href="https://pay.kiwify.com.br/egHbQKH" class="btn" style="ba ckground:linear-gradient(90deg,#ffaa00,#ff8800);">
+ACESSAR MÉTODO SIMPLES POR R$9,50
+</a>
+
+<h2>Dúvidas frequentes</h2>
+
+<div class="card faq">
+<p><b class="green">Preciso de experiência?</b><br>Não.</p>
+</div>
+
+<div class="card faq">
+<p><b class="green">Quanto tempo?</b><br>15 dias em média.</p>
+</div>
+
+<div class="card faq">
+<p><b class="green">Preciso aparecer?</b><br>Não.</p>
+</div>
+
+<div class="footer">seudominio.com</div>
+
+</div>
+
+<script>
+let time = 600;
+const timer = document.getElementById("timer");
+
+setInterval(() => {
+let m = Math.floor(time / 60);
+let s = time % 60;
+
+timer.innerHTML =
+String(m).padStart(2,'0') + ":" + String(s).padStart(2,'0');
+
+if(time > 0) time--;
+},1000);
+
+const stars = document.getElementById("stars");
+
+for(let i=0;i<120;i++){
+let star=document.createElement("div");
+star.classList.add("star");
+star.style.left=Math.random()*100+"%";
+star.style.top=Math.random()*100+"%";
+stars.appendChild(star);
+}
+</script>
+
+</body>
+</html>
